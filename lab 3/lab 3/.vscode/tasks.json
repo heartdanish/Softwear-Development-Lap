@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run cart-jsp (embedded Tomcat)",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"exec:java"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run cart-jsp (embedded Tomcat)",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"exec:java"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

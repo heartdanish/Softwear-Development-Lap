@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+  <classpathentry kind="src" path="."/>
+  <classpathentry kind="lib" path="lib/jakarta.servlet-api-6.0.0.jar"/>
+  <classpathentry kind="lib" path="lib/mysql-connector-j-8.0.33.jar"/>
+  <classpathentry kind="lib" path="lib/javax.servlet-api-4.0.1.jar"/>
+  <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+  <classpathentry kind="output" path="bin"/>
+</classpath>
