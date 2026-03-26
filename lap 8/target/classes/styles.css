@@ -1,0 +1,120 @@
+/* Chatbot Styles */
+
+.root {
+    -fx-background-color: #1a1a2e;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header */
+.header {
+    -fx-background-color: linear-gradient(to bottom, #16213e, #1a1a2e);
+    -fx-padding: 15;
+    -fx-alignment: center;
+}
+
+.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00d9ff;
+}
+
+.subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #8892b0;
+}
+
+/* Chat Area */
+.chat-scroll {
+    -fx-background-color: #1a1a2e;
+    -fx-background: #1a1a2e;
+}
+
+.chat-scroll .viewport {
+    -fx-background-color: #1a1a2e;
+}
+
+.messages-container {
+    -fx-padding: 20;
+    -fx-background-color: #1a1a2e;
+}
+
+/* Message Bubbles */
+.timestamp {
+    -fx-font-size: 10px;
+    -fx-text-fill: #5a6a8a;
+    -fx-padding: 0 0 5 0;
+}
+
+.bot-message {
+    -fx-background-color: #2d3561;
+    -fx-background-radius: 15 15 15 0;
+    -fx-text-fill: #e6f1ff;
+    -fx-padding: 12 16 12 16;
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+    -fx-max-width: 400;
+}
+
+.user-message {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 15 15 0 15;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 12 16 12 16;
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+    -fx-max-width: 400;
+}
+
+/* Input Area */
+.input-container {
+    -fx-background-color: #16213e;
+    -fx-padding: 15;
+    -fx-spacing: 10;
+}
+
+.message-input {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 20;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #5a6a8a;
+    -fx-padding: 12 16 12 16;
+    -fx-font-size: 14px;
+    -fx-pref-width: 350;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+.message-input:focused {
+    -fx-border-color: #00d9ff;
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+}
+
+.send-button {
+    -fx-background-color: linear-gradient(to bottom, #00d4ff, #0077b6);
+    -fx-background-radius: 20;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20 10 20;
+    -fx-cursor: hand;
+}
+
+.send-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #00e5ff, #00a8cc);
+}
+
+.send-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #0077b6, #005f8a);
+}
+
+/* Status */
+.status-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #5a6a8a;
+}
+
+.status-typing {
+    -fx-font-size: 11px;
+    -fx-text-fill: #00d9ff;
+}

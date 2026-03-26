@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.TextFlow?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="com.chatbot.ChatbotController" 
+            stylesheets="@styles.css"
+            fx:id="root">
+
+    <top>
+        <VBox styleClass="header">
+            <Label text="Java Chatbot" styleClass="title"/>
+            <Label text="AI Assistant" styleClass="subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane styleClass="chat-scroll" hbarPolicy="NEVER" vbarPolicy="ALWAYS">
+            <VBox fx:id="messagesContainer" styleClass="messages-container" spacing="15">
+            </VBox>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <VBox styleClass="input-container">
+            <HBox spacing="10">
+                <TextField fx:id="messageInput" promptText="Type your message..." 
+                           onAction="#sendMessage" styleClass="message-input"/>
+                <Button text="Send" onAction="#sendMessage" styleClass="send-button"/>
+            </HBox>
+            <Label fx:id="statusLabel" styleClass="status-label" text="Ready"/>
+        </VBox>
+    </bottom>
+</BorderPane>
